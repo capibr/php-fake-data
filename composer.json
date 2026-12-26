@@ -1,0 +1,258 @@
+{
+    "name": "capibr/fake-data",
+    "description": "Gerador de dados de teste coerentes do Brasil (pessoa, empresa, veículo e cartão), com documentos válidos, UF consistente e geração determinística por semente, igual em PHP e TypeScript.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "capibr",
+        "gerador",
+        "generator",
+        "dados de teste",
+        "test data",
+        "fake data",
+        "fixtures",
+        "pessoa",
+        "empresa",
+        "veiculo",
+        "cpf",
+        "cnpj",
+        "seed",
+        "brasil",
+        "brazil",
+        "php"
+    ],
+    "homepage": "https://capibr.github.io/bibliotecas/fake-data",
+    "authors": [
+        {
+            "name": "Felipe Sauer",
+            "homepage": "https://github.com/felipesauer",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/capibr/br/issues",
+        "source": "https://github.com/capibr/br/tree/main/packages/php/fake-data",
+        "docs": "https://capibr.github.io/bibliotecas/fake-data",
+        "security": "https://github.com/capibr/br/security/policy"
+    },
+    "funding": [
+        {
+            "type": "github",
+            "url": "https://github.com/sponsors/felipesauer"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/core": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../payment-card",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/payment-card": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../cep",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/cep": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../cnh",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/cnh": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../cnpj",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/cnpj": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../cns",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/cns": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../cpf",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/cpf": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../ddd",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/ddd": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../ie",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/ie": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../pis",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/pis": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../pix",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/pix": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../license-plate",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/license-plate": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../renavam",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/renavam": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../rg",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/rg": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../phone",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/phone": "0.1.0"
+                }
+            }
+        },
+        {
+            "type": "path",
+            "url": "../titulo-eleitor",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "capibr/titulo-eleitor": "0.1.0"
+                }
+            }
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "capibr/core": "^0.1",
+        "capibr/payment-card": "^0.1",
+        "capibr/cep": "^0.1",
+        "capibr/cnh": "^0.1",
+        "capibr/cnpj": "^0.1",
+        "capibr/cns": "^0.1",
+        "capibr/cpf": "^0.1",
+        "capibr/ddd": "^0.1",
+        "capibr/ie": "^0.1",
+        "capibr/pis": "^0.1",
+        "capibr/pix": "^0.1",
+        "capibr/license-plate": "^0.1",
+        "capibr/renavam": "^0.1",
+        "capibr/rg": "^0.1",
+        "capibr/phone": "^0.1",
+        "capibr/titulo-eleitor": "^0.1"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.0",
+        "phpstan/phpstan": "^2.0",
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "infection/infection": "^0.32.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Capibr\\FakeData\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Capibr\\FakeData\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest --coverage --strict-coverage --min=100",
+        "test:coverage": "php -d pcov.enabled=1 vendor/bin/pest --coverage --strict-coverage --min=100",
+        "test:mutation": "bash scripts/mutation.sh",
+        "test:parity": "pest tests/Unit/ParityTest.php",
+        "analyse": "phpstan analyse",
+        "format": "php-cs-fixer fix",
+        "format:check": "php-cs-fixer fix --dry-run --diff"
+    },
+    "minimum-stability": "alpha",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "infection/extension-installer": true
+        }
+    }
+}
